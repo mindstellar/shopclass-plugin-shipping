@@ -8,7 +8,7 @@ Author: Navjot Tomer (Mindstellar)
 Author URI: https://mindstellar.com
 Short Name: shipping
 Requires Shopclass: 7.1.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.2
 Support URI: https://github.com/mindstellar/shopclass-plugin-shipping/issues
 Modes: shop

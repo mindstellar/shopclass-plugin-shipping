@@ -182,4 +182,10 @@ osc_add_filter('admin_billing_carriers', [Listener::class, 'onCarriers'], 10);
 $listed = \mindstellar\boot\CoreServices::dispatcher()->dispatch(new \mindstellar\billing\event\CarriersListing());
 pin('the order screen suggests the set-up couriers', ['Delhivery', 'Blue Dart'], $listed->names());
 
+harness_section('product form');
+pin('without the plugin, core hides weight and shipping class', false, osc_apply_filter('admin_item_shipping_fields', false));
+require_once $core . '/oc-includes/osclass/helpers/hSettings.php';
+require __DIR__ . '/../../index.php';
+pin('the plugin asks for them', true, osc_apply_filter('admin_item_shipping_fields', false));
+
 exit(harness_result());

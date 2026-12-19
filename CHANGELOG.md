@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.5
+
+### Fixed
+- Shopclass 7.2 shows a product's weight and shipping class only while this plugin is on.
+
 ## 0.3.4
 
 ### Changed
